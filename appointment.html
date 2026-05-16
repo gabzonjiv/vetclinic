@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"><title>Запись — ВетКлиника</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <a class="sidebar-logo" href="index.html"><span class="logo-icon">🐾</span><span class="logo-text">ВетКлиника</span><span class="logo-sub">Плюс</span></a>
+    <nav class="sidebar-nav">
+      <a class="nav-item" href="index.html"><span class="icon">🏠</span> Главная</a>
+      <a class="nav-item active" href="appointment.html"><span class="icon">📅</span> Записаться</a>
+      <a class="nav-item" href="myappointments.html"><span class="icon">📋</span> Мои записи</a>
+    </nav>
+    <div class="sidebar-user"><div class="name" id="user-name"></div><div class="role" id="user-role"></div><button class="btn-logout" onclick="logout()">Выйти</button></div>
+  </aside>
+  <main class="main">
+    <div class="topbar"><div><h1>Запись на приём</h1><div class="topbar-sub">Заполните данные о питомце и выберите удобное время</div></div></div>
+    <div class="content-pad" style="max-width:600px;">
+
+      <div class="section-title">🐾 Данные питомца</div>
+      <div class="field-row">
+        <div class="field"><label>Кличка</label><input type="text" id="pet_name" placeholder="Шарик"><span class="err" id="err-pet_name"></span></div>
+        <div class="field"><label>Вид животного</label>
+          <select id="pet_type"><option value="">— Выберите —</option><option>Собака</option><option>Кошка</option><option>Птица</option><option>Грызун</option><option>Другое</option></select>
+          <span class="err" id="err-pet_type"></span>
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label>Порода</label><input type="text" id="pet_breed" placeholder="Лабрадор"></div>
+        <div class="field"><label>Возраст (лет)</label><input type="number" id="pet_age" min="0" max="30" placeholder="3"><span class="err" id="err-pet_age"></span></div>
+      </div>
+
+      <div class="section-title" style="margin-top:24px;">🩺 Услуга и врач</div>
+      <div class="field"><label>Услуга</label><select id="service" onchange="updatePrice()"><option value="">— Выберите услугу —</option></select><span class="err" id="err-service"></span></div>
+      <div class="field"><label>Врач</label><select id="doctor"><option value="">— Выберите врача —</option></select><span class="err" id="err-doctor"></span></div>
+      <div class="field-row">
+        <div class="field"><label>Дата</label><input type="date" id="date"><span class="err" id="err-date"></span></div>
+        <div class="field"><label>Время</label><input type="time" id="time"><span class="err" id="err-time"></span></div>
+      </div>
+      <div class="field"><label>Жалобы / симптомы</label><input type="text" id="complaint" placeholder="Опишите проблему..."></div>
+
+      <div class="price-box" id="price-box">Выберите услугу</div>
+      <div class="err-box" id="err-general"></div>
+      <button class="btn-main" id="btn-book" onclick="book()" disabled>Записаться на приём</button>
+    </div>
+  </main>
+</div>
+<script src="js/appointment.js"></script>
+</body></html>

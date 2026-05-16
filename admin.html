@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"><title>Управление — ВетКлиника</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <a class="sidebar-logo" href="index.html"><span class="logo-icon">🐾</span><span class="logo-text">ВетКлиника</span><span class="logo-sub">Плюс</span></a>
+    <nav class="sidebar-nav">
+      <a class="nav-item" href="index.html"><span class="icon">🏠</span> Главная</a>
+      <a class="nav-item active" href="admin.html"><span class="icon">⚙️</span> Управление</a>
+    </nav>
+    <div class="sidebar-user"><div class="name" id="user-name"></div><div class="role" id="user-role"></div><button class="btn-logout" onclick="logout()">Выйти</button></div>
+  </aside>
+  <main class="main">
+    <div class="topbar"><h1>⚙️ Панель управления</h1></div>
+    <div class="content-pad">
+
+      <div class="admin-section">
+        <div class="section-title">🩺 Услуги</div>
+        <div class="add-grid">
+          <div class="field"><label>Название</label><input type="text" id="s-title" placeholder="Первичный приём"></div>
+          <div class="field"><label>Категория</label><input type="text" id="s-category" placeholder="Терапия"></div>
+          <div class="field"><label>Цена (₽)</label><input type="number" id="s-price" placeholder="800"></div>
+          <div class="field"><label>Длительность (мин)</label><input type="number" id="s-duration" placeholder="30"></div>
+          <div class="err-box" id="err-service"></div>
+          <button class="btn-main" onclick="addService()">+ Добавить услугу</button>
+        </div>
+        <table><thead><tr><th>Название</th><th>Категория</th><th>Цена</th><th>Длит.</th><th></th></tr></thead><tbody id="services-list"></tbody></table>
+      </div>
+
+      <div class="admin-section">
+        <div class="section-title">📋 Все записи</div>
+        <table><thead><tr><th>Клиент</th><th>Питомец</th><th>Услуга</th><th>Врач</th><th>Дата</th><th>Стоимость</th><th>Статус</th></tr></thead><tbody id="appointments-list"></tbody></table>
+      </div>
+
+      <div class="admin-section">
+        <div class="section-title">👥 Клиенты</div>
+        <table><thead><tr><th>Логин</th><th>ФИО</th><th>Телефон</th><th>Email</th><th>Роль</th></tr></thead><tbody id="users-list"></tbody></table>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="js/admin.js"></script>
+</body></html>

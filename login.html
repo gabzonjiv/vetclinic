@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"><title>Вход — ВетКлиника</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="auth-wrap">
+  <div class="auth-box">
+    <div class="auth-side">
+      <div class="big-icon">🏥</div>
+      <h2>С возвращением!</h2>
+      <p>Войдите чтобы записать питомца к врачу или посмотреть историю приёмов.</p>
+    </div>
+    <div class="auth-main">
+      <h3>Вход в аккаунт</h3>
+      <div class="field"><label>Логин</label><input type="text" id="login" placeholder="Ваш логин"><span class="err" id="err-login"></span></div>
+      <div class="field"><label>Пароль</label>
+        <div class="pass-wrap"><input type="password" id="password" placeholder="Ваш пароль"><span class="toggle-pass" id="toggle-pass" onclick="togglePass()">Показать</span></div>
+        <span class="err" id="err-password"></span>
+      </div>
+      <div class="err-box" id="err-general"></div>
+      <button class="btn-main" onclick="login()">Войти</button>
+      <div class="auth-link">Нет аккаунта? <a href="register.html">Зарегистрироваться</a></div>
+    </div>
+  </div>
+</div>
+<script src="js/login.js"></script>
+</body></html>

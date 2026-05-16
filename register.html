@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="UTF-8"><title>Регистрация — ВетКлиника</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<div class="auth-wrap">
+  <div class="auth-box">
+    <div class="auth-side">
+      <div class="big-icon">🐾</div>
+      <h2>ВетКлиника Плюс</h2>
+      <p>Профессиональная помощь вашим питомцам. Опытные врачи, современное оборудование.</p>
+    </div>
+    <div class="auth-main">
+      <h3>Регистрация</h3>
+      <div class="field"><label>ФИО</label><input type="text" id="fio" placeholder="Иванов Иван Иванович"><span class="err" id="err-fio"></span></div>
+      <div class="field-row">
+        <div class="field"><label>Логин</label><input type="text" id="login" placeholder="Мин. 6 символов"><span class="err" id="err-login"></span></div>
+        <div class="field"><label>Телефон</label><input type="text" id="phone" placeholder="+7(XXX)XXX-XX-XX"><span class="err" id="err-phone"></span></div>
+      </div>
+      <div class="field"><label>Email</label><input type="text" id="email" placeholder="example@mail.ru"><span class="err" id="err-email"></span></div>
+      <div class="field"><label>Пароль</label>
+        <div class="pass-wrap"><input type="password" id="password" placeholder="Мин. 8 символов, буква + цифра"><span class="toggle-pass" id="toggle-pass" onclick="togglePass()">Показать</span></div>
+        <span class="err" id="err-password"></span>
+      </div>
+      <div class="err-box" id="err-general"></div>
+      <button class="btn-main" onclick="register()">Создать аккаунт</button>
+      <div class="auth-link">Уже есть аккаунт? <a href="login.html">Войти</a></div>
+    </div>
+  </div>
+</div>
+<script src="js/register.js"></script>
+</body></html>
